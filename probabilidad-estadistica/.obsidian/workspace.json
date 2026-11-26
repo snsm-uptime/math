@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "resumen/02-reglas-y-bayes/04-preguntas-de-validación.md",
+                "file": "resumen/01-fundamentos/03-varianza-var-x.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "04-preguntas-de-validación"
+              "title": "03-varianza-var-x"
             },
             "group": "9956816c9276733b"
           }
@@ -34,7 +34,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "resumen/02-reglas-y-bayes/04-preguntas-de-validación.md",
+                "file": "resumen/01-fundamentos/03-varianza-var-x.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -70,7 +70,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graph of 04-preguntas-de-validación"
+              "title": "Graph of 03-varianza-var-x"
             },
             "group": "9956816c9276733b"
           }
@@ -136,8 +136,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "1179fd23ec9958e5",
@@ -244,6 +243,19 @@
   },
   "active": "0098e1ba830460a7",
   "lastOpenFiles": [
+    "practicas/03-metricas-clasificacion/pregunta-10-metricas-clasificacion.ipynb",
+    "practicas/05-informacion-inferencia/ab-testing-pregunta-8.ipynb",
+    "practicas/05-informacion-inferencia/z-score-pregunta-8.ipynb",
+    "practicas/05-informacion-inferencia",
+    "practicas/04-distribuciones/binomial-propiedades.ipynb",
+    "practicas/03-metricas-clasificacion/metricas-clases-desbalanceadas.ipynb",
+    "practicas/03-metricas-clasificacion/f1-score-afirmaciones.ipynb",
+    "practicas/03-metricas-clasificacion",
+    "practicas/02-reglas-y-bayes/regla-del-producto-afirmaciones.ipynb",
+    "practicas/01-fundamentos/factores-exactitud-analisis.ipynb",
+    "practicas/04-distribuciones/poisson-afirmaciones.ipynb",
+    "resumen/01-fundamentos/02-esperanza-e-x.md",
+    "resumen/02-reglas-y-bayes/04-preguntas-de-validación.md",
     "resumen/02-reglas-y-bayes/03-teorema-de-bayes.md",
     "resumen/02-reglas-y-bayes/02-reglas-y-bayes.md",
     "resumen/02-reglas-y-bayes/01-regla-de-la-suma.md",
@@ -256,7 +268,6 @@
     "resumen/01-fundamentos/05-covarianza-cov-x-y.md",
     "resumen/01-fundamentos/03-varianza-var-x.md",
     "resumen/01-fundamentos/04-desviación-estándar-σ.md",
-    "resumen/01-fundamentos/02-esperanza-e-x.md",
     "resumen/01-fundamentos/01-incertidumbre.md",
     "resumen/01-fundamentos/01-fundamentos.md",
     "resumen/glosario/09-evento.md",
@@ -267,18 +278,6 @@
     "resumen/glosario/21-valor-predictivo-negativo.md",
     "resumen/glosario/29-micro-f1-score.md",
     "resumen/glosario/31-distribucion-binomial.md",
-    "resumen/glosario/30-f-beta-score.md",
-    "resumen/glosario/26-verdadero-negativo.md",
-    "resumen/glosario/28-macro-f1-score.md",
-    "resumen/08-comprobacion-final",
-    "resumen/07-discrepancias",
-    "resumen/06-glosario-notacion",
-    "resumen/05b-ajuste-a-distribucion",
-    "resumen/05-informacion-inferencia",
-    "resumen/04-distribuciones",
-    "resumen/03-metricas-clasificacion",
-    "resumen/02-reglas-y-bayes",
-    "resumen/01-fundamentos",
-    "resumen/00-leeme"
+    "resumen/glosario/30-f-beta-score.md"
   ]
 }
