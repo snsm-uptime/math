@@ -1,0 +1,199 @@
+{
+  "main": {
+    "id": "4adf5c5d84c2e002",
+    "type": "split",
+    "children": [
+      {
+        "id": "3404b66b21362e34",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0098e1ba830460a7",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "assets/apuntes-probabilidad-y-estadistica.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "apuntes-probabilidad-y-estadistica"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3214de13c6d3cfd7",
+    "type": "split",
+    "children": [
+      {
+        "id": "cb0527693b3efcce",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "390284c161bfc0d3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "55fd5e84770e4c4f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "9862d93cfa1d1fca",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "1179fd23ec9958e5",
+    "type": "split",
+    "children": [
+      {
+        "id": "f9b4e5e6d2a13f27",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "248d9d3ebaf66771",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "assets/apuntes-probabilidad-y-estadistica.pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "92b6ed447a4d311a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "assets/apuntes-probabilidad-y-estadistica.pdf",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "edc507024dc048af",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "720f698891442fe0",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "a6e376b2ad4bac7a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "assets/apuntes-probabilidad-y-estadistica.pdf",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "0098e1ba830460a7",
+  "lastOpenFiles": [
+    "assets/solved-notebook/heights_data.csv",
+    "assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb",
+    "assets/solved-notebook",
+    "assets/310-s-Probabilidad-y-Estadistica-en-IA/heights_data.csv",
+    "assets/310-s-Probabilidad-y-Estadistica-en-IA/310-s-Probabilidad-y-Estadistica-en-IA.ipynb",
+    "assets/310-s-Probabilidad-y-Estadistica-en-IA"
+  ]
+}
