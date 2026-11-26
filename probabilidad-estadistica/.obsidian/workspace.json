@@ -11,13 +11,68 @@
             "id": "0098e1ba830460a7",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "assets/apuntes-probabilidad-y-estadistica.pdf"
+                "file": "resumen/02-reglas-y-bayes/04-preguntas-de-validación.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "apuntes-probabilidad-y-estadistica"
-            }
+              "icon": "lucide-file",
+              "title": "04-preguntas-de-validación"
+            },
+            "group": "9956816c9276733b"
+          }
+        ]
+      },
+      {
+        "id": "f0ce636a41b4b04e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c7e24f740df311ef",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "resumen/02-reglas-y-bayes/04-preguntas-de-validación.md",
+                "options": {
+                  "collapse-filter": false,
+                  "search": "",
+                  "localJumps": 2,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [
+                    {
+                      "query": "path:resumen/glosario  ",
+                      "color": {
+                        "a": 1,
+                        "rgb": 14701138
+                      }
+                    }
+                  ],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 2.30368632707775,
+                  "lineSizeMultiplier": 5,
+                  "collapse-forces": false,
+                  "centerStrength": 0.867124664879357,
+                  "repelStrength": 20,
+                  "linkStrength": 1,
+                  "linkDistance": 320,
+                  "scale": 1.1652964724120225,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graph of 04-preguntas-de-validación"
+            },
+            "group": "9956816c9276733b"
           }
         ]
       }
@@ -189,11 +244,41 @@
   },
   "active": "0098e1ba830460a7",
   "lastOpenFiles": [
-    "assets/solved-notebook/heights_data.csv",
-    "assets/solved-notebook/310-s-Probabilidad-y-Estadistica-en-IA.ipynb",
-    "assets/solved-notebook",
-    "assets/310-s-Probabilidad-y-Estadistica-en-IA/heights_data.csv",
-    "assets/310-s-Probabilidad-y-Estadistica-en-IA/310-s-Probabilidad-y-Estadistica-en-IA.ipynb",
-    "assets/310-s-Probabilidad-y-Estadistica-en-IA"
+    "resumen/02-reglas-y-bayes/03-teorema-de-bayes.md",
+    "resumen/02-reglas-y-bayes/02-reglas-y-bayes.md",
+    "resumen/02-reglas-y-bayes/01-regla-de-la-suma.md",
+    "resumen/glosario/10-eventos-mutuamente-excluyentes.md",
+    "resumen/glosario/00-indice.md",
+    "resumen/glosario/42-valor-p.md",
+    "resumen/02-reglas-y-bayes/02-regla-del-producto.md",
+    "resumen/01-fundamentos/07-preguntas-de-validación.md",
+    "resumen/01-fundamentos/06-elegir-entre-varianza-y-covarianza.md",
+    "resumen/01-fundamentos/05-covarianza-cov-x-y.md",
+    "resumen/01-fundamentos/03-varianza-var-x.md",
+    "resumen/01-fundamentos/04-desviación-estándar-σ.md",
+    "resumen/01-fundamentos/02-esperanza-e-x.md",
+    "resumen/01-fundamentos/01-incertidumbre.md",
+    "resumen/01-fundamentos/01-fundamentos.md",
+    "resumen/glosario/09-evento.md",
+    "resumen/glosario/13-probabilidad-a-priori.md",
+    "resumen/glosario/25-falso-negativo.md",
+    "resumen/glosario/12-regla-de-la-suma.md",
+    "resumen/glosario/33-distribucion-de-poisson.md",
+    "resumen/glosario/21-valor-predictivo-negativo.md",
+    "resumen/glosario/29-micro-f1-score.md",
+    "resumen/glosario/31-distribucion-binomial.md",
+    "resumen/glosario/30-f-beta-score.md",
+    "resumen/glosario/26-verdadero-negativo.md",
+    "resumen/glosario/28-macro-f1-score.md",
+    "resumen/08-comprobacion-final",
+    "resumen/07-discrepancias",
+    "resumen/06-glosario-notacion",
+    "resumen/05b-ajuste-a-distribucion",
+    "resumen/05-informacion-inferencia",
+    "resumen/04-distribuciones",
+    "resumen/03-metricas-clasificacion",
+    "resumen/02-reglas-y-bayes",
+    "resumen/01-fundamentos",
+    "resumen/00-leeme"
   ]
 }

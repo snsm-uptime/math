@@ -2,6 +2,11 @@
 
 This repo uses an agent toolkit layered over [GitHub Spec Kit](https://github.github.io/spec-kit/). Spec Kit owns delivery (specify, clarify, plan, tasks, implement); the skills here work before and around it. Design principles live in `.specify/memory/constitution.md`; this file holds agent behavior only. `AGENTS.md` is the source; `CLAUDE.md` is a symlink to it, so always edit `AGENTS.md`.
 
+## Session start
+
+- Before any Spec Kit or harness script, and before any `specify` command, activate the project venv: `source .venv/bin/activate`. The venv lives at `./.venv/` (git-ignored) and holds PyYAML, which `.specify/scripts/bash/resolve-template.sh` needs to compose preset templates. System Python is externally managed and cannot install it.
+- If `.venv/` is missing, create it once: `python3 -m venv .venv && .venv/bin/pip install pyyaml`.
+
 ## 1. Layout
 
 - `skills/<name>/`: skill sources, shipped by the `harness` plugin and invoked as `/harness:<name>`. Add a skill by adding its folder; no link is needed.

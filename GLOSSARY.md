@@ -60,8 +60,12 @@ _Evitar_: Precisión (en el sentido de calidad de los datos)
 ## Métricas de clasificación
 
 **Precisión**:
-Proporción de predicciones correctas sobre el total de predicciones: (VP + VN) / (VP + FP + VN + FN). Sólo tiene sentido cuando las clases están balanceadas.
-_Evitar_: Accuracy, exactitud
+Proporción de predicciones positivas que son realmente positivas: VP / (VP + FP). Es el mismo cálculo que el valor predictivo positivo.
+_Evitar_: exactitud (en el sentido de métrica de clasificación)
+
+**Tasa de aciertos**:
+Proporción de predicciones correctas sobre el total de predicciones: (VP + VN) / (VP + FP + VN + FN). Sólo es informativa cuando las clases están balanceadas.
+_Evitar_: Accuracy
 
 ## Distribuciones
 
@@ -141,7 +145,7 @@ Proporción de verdaderos negativos entre todos los casos realmente negativos: V
 _Nota_: Los apuntes la etiquetan como *False Negative Rate*, y esa etiqueta es incorrecta. La tasa de falsos negativos es FN / (FN + VP) = 1 − Sensibilidad. Esta entrada usa la fórmula VN / (VN + FP), que sí define la especificidad (y es igual a 1 − FPR). Se recomienda esta fórmula porque es la que coincide con el nombre del concepto; la etiqueta de los apuntes se descarta.
 
 **Valor predictivo positivo**:
-Proporción de verdaderos positivos entre todas las predicciones positivas: VP / (VP + FP).
+Proporción de verdaderos positivos entre todas las predicciones positivas: VP / (VP + FP). Es la misma fórmula que Precisión.
 _Evitar_: Precisión positiva, Positive Predictive Value
 
 **Valor predictivo negativo**:
@@ -153,3 +157,9 @@ Media armónica de la precisión y la sensibilidad.
 
 **Fβ Score**:
 Generalización del F1 Score que permite dar más peso a la sensibilidad (β > 1) o a la precisión (β < 1).
+
+**Macro F1 Score**:
+Promedio del F1 de cada clase, con el mismo peso para todas las clases sin importar su tamaño.
+
+**Micro F1 Score**:
+F1 calculado sumando VP, FP y FN de todas las clases antes de dividir. En clasificación multiclase de una sola etiqueta coincide con la Tasa de aciertos.

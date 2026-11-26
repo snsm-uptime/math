@@ -1,0 +1,59 @@
+%% Begin Waypoint %%
+- **[[00-leeme]]**
+- **[[01-fundamentos]]**
+- **[[02-reglas-y-bayes]]**
+- **[[03-metricas-clasificacion]]**
+- **[[04-distribuciones]]**
+- **[[05-informacion-inferencia]]**
+- **[[05b-ajuste-a-distribucion]]**
+- **[[06-glosario-notacion]]**
+- **[[07-discrepancias]]**
+- **[[08-comprobacion-final]]**
+- **glosario**
+	- [[00-indice]]
+	- [[01-incertidumbre]]
+	- [[02-exactitud]]
+	- [[03-variable-aleatoria]]
+	- [[04-distribucion-de-probabilidad]]
+	- [[05-esperanza]]
+	- [[06-varianza]]
+	- [[07-desviacion-estandar]]
+	- [[08-covarianza]]
+	- [[09-evento]]
+	- [[10-eventos-mutuamente-excluyentes]]
+	- [[11-eventos-independientes]]
+	- [[12-regla-de-la-suma]]
+	- [[13-probabilidad-a-priori]]
+	- [[14-probabilidad-marginal]]
+	- [[15-probabilidad-a-posteriori]]
+	- [[16-precision]]
+	- [[17-tasa-de-aciertos]]
+	- [[18-sensibilidad]]
+	- [[19-especificidad]]
+	- [[20-valor-predictivo-positivo]]
+	- [[21-valor-predictivo-negativo]]
+	- [[22-matriz-de-confusion]]
+	- [[23-verdadero-positivo]]
+	- [[24-falso-positivo]]
+	- [[25-falso-negativo]]
+	- [[26-verdadero-negativo]]
+	- [[27-f1-score]]
+	- [[28-macro-f1-score]]
+	- [[29-micro-f1-score]]
+	- [[30-f-beta-score]]
+	- [[31-distribucion-binomial]]
+	- [[32-distribucion-normal]]
+	- [[33-distribucion-de-poisson]]
+	- [[34-distribucion-uniforme-continua]]
+	- [[35-distribucion-uniforme-discreta]]
+	- [[36-distribucion-exponencial]]
+	- [[37-entropia]]
+	- [[38-entropia-cruzada]]
+	- [[39-z-score]]
+	- [[40-hipotesis-nula]]
+	- [[41-hipotesis-alternativa]]
+	- [[42-valor-p]]
+	- [[43-estadistico-t]]
+
+%% End Waypoint %%
+
