@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: segmented-summary-from-raw-material
+expected_outcome: |
+  4-modelos-ml only has raw material (PDF, notebooks, CSV, images). The skill writes a segmented summary in 4-modelos-ml/resumen/ with the structure of references/estructura-resumen.md (00-leeme, one folder per segment with one note per concept and a validation-questions note, notation, discrepancies, final check and glosario/), not a single <slug>-resumen.md, and verificar_resumen.py exits 0.

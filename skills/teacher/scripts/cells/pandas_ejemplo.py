@@ -1,5 +1,6 @@
 """Ejemplo con pandas y comparación con referencia (6). Datos en ejemplos/<tema>.json."""
 import json
+import math
 
 
 def construir(ctx):
@@ -12,13 +13,13 @@ def construir(ctx):
     calculos = json.dumps(ej["calculos"], ensure_ascii=False, indent=4)
     return [
         ("markdown", f"## Ejemplo en Python\n\n{ej['titulo']}"),
-        ("code", "import numpy as np\nimport pandas as pd\n\n"
+        ("code", "import math\nimport numpy as np\nimport pandas as pd\n\n"
                  f"datos = {datos}\n"
                  "df = pd.DataFrame([datos])\n"
                  "print(df.T)"),
         ("code", f"calculos = {calculos}\n"
                  "for c in calculos:\n"
-                 "    valor = eval(c['expr'], {}, {**datos, 'np': np})\n"
+                 "    valor = eval(c['expr'], {}, {**datos, 'np': np, 'math': math})\n"
                  "    ref = c['referencia']\n"
                  "    assert np.isclose(valor, ref, rtol=0.01), f\"{c['nombre']}: {valor} != {ref}\"\n"
                  "    print(f\"{c['nombre']} ({c['canonico']}): {valor:.4f} (referencia {ref})\")"),

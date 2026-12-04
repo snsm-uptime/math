@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pending-example-no-invented-values
+expected_outcome: |
+  04-distribuciones has no ejemplos JSON, so the notebook shows a Pendiente note in the pandas section and invents no numbers, and still builds.

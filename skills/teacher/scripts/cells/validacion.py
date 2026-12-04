@@ -6,7 +6,7 @@ def construir(ctx):
     preguntas = [f for f in ctx["archivos"] if "preguntas" in f.stem.lower()]
     if not preguntas:
         return [("markdown", "## Preguntas de validación\n\nPendiente: el tema no tiene archivo de preguntas.")]
-    cuerpo = preguntas[0].read_text(encoding="utf-8")
+    cuerpo = ctx["leer"](preguntas[0])
     cuerpo = re.sub(r"^#+ .*\n", "", cuerpo, count=1).replace("<details>", "").replace("</details>", "")
     cuerpo = cuerpo.replace("<summary>Respuesta</summary>", "**Respuesta:**")
     return [

@@ -1,0 +1,9 @@
+{
+  "name": "harness",
+  "version": "0.1.0",
+  "description": "Agent toolkit layered over GitHub Spec Kit: brainstorm, wayfinder, research, domain modeling, memory, handoff and teacher skills.",
+  "author": {
+    "name": "Sebastian Soto M"
+  },
+  "license": "MIT"
+}

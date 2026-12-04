@@ -1,0 +1,11 @@
+{
+  "titulo": "Impureza de Gini de un nodo con p = 0.6 de clase 1, tomado del apunte (G = 1 − (0.6² + 0.4²) = 0.48).",
+  "datos": {"p": 0.6},
+  "calculos": [
+    {"nombre": "Gini, forma 1: 1 − [p² + (1 − p)²]", "canonico": "Impureza de Gini",
+     "expr": "1 - (p**2 + (1 - p)**2)", "referencia": 0.48},
+    {"nombre": "Gini, forma 2: 2p(1 − p)", "canonico": "Impureza de Gini",
+     "expr": "2 * p * (1 - p)", "referencia": 0.48}
+  ],
+  "python": {"p": "p"}
+}

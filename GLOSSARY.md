@@ -163,3 +163,121 @@ Promedio del F1 de cada clase, con el mismo peso para todas las clases sin impor
 
 **Micro F1 Score**:
 F1 calculado sumando VP, FP y FN de todas las clases antes de dividir. En clasificación multiclase de una sola etiqueta coincide con la Tasa de aciertos.
+
+## Modelos de machine learning
+
+**Impureza de Gini**:
+Medida de la mezcla de clases en un nodo: G = 1 − Σ p_c². En problemas binarios, G = 2p(1 − p).
+_Evitar_: Índice de Gini
+
+**Ganancia de información**:
+Reducción de la impureza que produce un corte: G_padre − G_corte, donde G_corte es la media de las impurezas de los hijos ponderada por el número de observaciones de cada uno.
+
+**Árbol de decisión**:
+Modelo que divide los datos con cortes sobre una variable y un umbral hasta llegar a las hojas.
+
+**Regresión lineal**:
+Modelo y = β0 + β1·x que estima los parámetros que minimizan la suma de los cuadrados de los residuos.
+
+**Regresión logística**:
+Modelo para clasificación binaria que estima p(x) = 1 / (1 + e^−(β0 + β1·x)) y se entrena con coste de entropía cruzada.
+
+**Descenso de gradiente**:
+Método iterativo que mueve los parámetros en sentido contrario al gradiente del coste: β ← β − η∇J(β).
+
+**Tasa de aprendizaje**:
+Tamaño η del paso que da el descenso de gradiente en cada iteración.
+
+**Función de coste**:
+Función que mide el error del modelo y que el entrenamiento busca minimizar.
+
+**Sobreajuste**:
+Situación en la que el modelo memoriza el ruido de los datos de entrenamiento: sesgo bajo, varianza alta y mal desempeño en datos nuevos.
+_Evitar_: Overfitting
+
+**Infraajuste**:
+Situación en la que el modelo es demasiado simple para capturar el patrón: sesgo alto, varianza baja y mal desempeño tanto en entrenamiento como en datos nuevos.
+_Evitar_: Underfitting
+
+**Sesgo**:
+Error de un modelo que se debe a que es demasiado simple para el patrón de los datos. Un sesgo alto lleva al infraajuste.
+_Evitar_: Bias
+
+**Varianza del modelo**:
+Error de un modelo que se debe a que depende demasiado de los datos concretos de entrenamiento: cambia mucho si esos datos cambian un poco. Una varianza del modelo alta lleva al sobreajuste. No es la varianza de una variable aleatoria.
+_Evitar_: Varianza (sin calificar, cuando se refiere al modelo)
+
+**Hiperparámetro**:
+Opción de un modelo que no se aprende de los datos sino que se fija antes de entrenar, como la profundidad máxima de un árbol o la constante C de una SVM.
+_Evitar_: Parámetro (cuando se fija antes de entrenar)
+
+**Regularización L1 (Lasso)**:
+Término λ·Σ|β_i| que se suma al coste y tiende a poner coeficientes exactamente a cero, como selección automática de variables.
+
+**Regularización L2 (Ridge)**:
+Término λ·Σβ_i² que se suma al coste y encoge los coeficientes sin anularlos.
+
+**Error absoluto medio (MAE)**:
+Media de |y − ŷ|. Penaliza todos los residuos por igual.
+
+**Error cuadrático medio (MSE)**:
+Media de (y − ŷ)².
+_Evitar_: Mean squared error
+
+**Raíz del error cuadrático medio (RMSE)**:
+Raíz cuadrada del MSE. Conserva las unidades de y.
+
+**Error porcentual absoluto medio (MAPE)**:
+100/m · Σ |(y − ŷ)/y|. Mide el error relativo.
+
+**Coeficiente de determinación (R²)**:
+Proporción de la varianza de y que explica el modelo.
+
+**Coeficiente de correlación de Pearson (r)**:
+Covarianza normalizada por las desviaciones estándar de ambas variables. r = 1 o −1 indica relación lineal perfecta; r = 0 indica ausencia de relación lineal.
+
+**Validación cruzada k-fold**:
+Promedio de k métricas obtenidas al entrenar con k − 1 particiones y validar con la restante.
+
+**Fuga de datos**:
+Uso, durante el entrenamiento, de información de los datos de validación o de prueba. Hace que las métricas parezcan mejores de lo que serán con datos nuevos.
+_Evitar_: Data leakage, leakage
+
+**Muestra bootstrap**:
+Muestra del mismo tamaño que los datos originales obtenida sorteando con reemplazo, de modo que unas observaciones aparecen repetidas y otras no aparecen.
+_Evitar_: Bootstrap (como sustantivo suelto)
+
+**Random forest**:
+Ensamble de árboles de decisión, cada uno entrenado con una muestra bootstrap de los datos y un subconjunto aleatorio de variables en cada corte, que clasifica por voto por mayoría de los árboles.
+_Evitar_: Bosque aleatorio
+
+**Máquina de vectores de soporte (SVM)**:
+Clasificador que maximiza el margen entre clases. El margen es la distancia entre el hiperplano y los vectores de soporte, los puntos que lo delimitan.
+
+**Curva ROC**:
+Curva de la tasa de verdaderos positivos frente a la tasa de falsos positivos al variar el umbral de decisión.
+
+**AUC**:
+Área bajo la curva ROC. 0.5 equivale a azar y 1 a un clasificador perfecto.
+
+## Preprocesamiento y reducción de dimensionalidad
+
+**Escalado**:
+Transformación que lleva las variables a rangos comparables para que ninguna domine por sus unidades. La estandarización es un caso de escalado.
+_Evitar_: Normalización (cuando se refiere a cualquier escalado)
+
+**Estandarización**:
+Escalado que sustituye cada valor por su Z-score, de modo que cada variable queda con media 0 y desviación estándar 1.
+
+**Valor atípico**:
+Observación que se aleja mucho del resto de valores de su variable. Puede ser un error de medida o información real.
+_Evitar_: Outlier
+
+**Análisis de componentes principales (PCA)**:
+Método de reducción de dimensionalidad que proyecta las variables sobre nuevas direcciones ortogonales, ordenadas por la varianza de los datos que recoge cada una.
+
+**Componente principal**:
+Cada una de las direcciones que obtiene el PCA: una combinación lineal de las variables originales, sin correlación con las demás componentes.
+
+**Varianza explicada**:
+Proporción de la varianza total de los datos que recoge una componente principal; sumada sobre las primeras componentes da la varianza explicada acumulada.

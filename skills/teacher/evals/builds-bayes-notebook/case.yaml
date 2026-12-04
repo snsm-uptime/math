@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: builds-bayes-notebook
+expected_outcome: |
+  The notebook for 02-reglas-y-bayes is written, executes without errors, and contains the theorem, the symbol table and a pandas example that matches the reference value 0.167.

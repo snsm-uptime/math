@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: subfolder-for-large-topic
+expected_outcome: |
+  Because 03-metricas-clasificacion has more than 5 content notes, the notebook goes into a subfolder named after its slug, not directly into the topic folder.

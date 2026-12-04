@@ -9,13 +9,14 @@ SIMBOLO = re.compile(r"^- \$(.+?)\$:\s*(.+)$")
 def construir(ctx):
     filas = []
     for f in ctx["archivos"]:
-        for l in f.read_text(encoding="utf-8").splitlines():
+        for l in ctx["leer"](f).splitlines():
             m = SIMBOLO.match(l.strip())
             if not m:
                 continue
             simbolo, significado = m.group(1), m.group(2)
+            # Sólo se nombra el término si la lectura empieza por él; mencionarlo dentro no basta.
             nombre = next((e["nombre"] for e in ctx["glosario"]
-                           if e["nombre"].lower() in significado.lower()), "")
+                           if significado.lower().startswith(e["nombre"].lower())), "")
             python = ctx.get("python", {}).get(simbolo, "")
             fila = f"| ${simbolo}$ | {nombre or '—'} | {significado} | {('`' + python + '`') if python else '—'} |"
             if fila not in filas:

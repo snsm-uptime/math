@@ -1,0 +1,9 @@
+{
+  "titulo": "Distribución binomial: 4 de 10 artículos defectuosos con p = 0.1, del ejemplo de la nota de binomial.",
+  "datos": {"n": 10, "k": 4, "p": 0.1},
+  "calculos": [
+    {"nombre": "P(X = 4)", "canonico": "Distribución binomial",
+     "expr": "math.comb(n, k) * p**k * (1 - p)**(n - k)", "referencia": 0.01116}
+  ],
+  "python": {"n": "n", "k": "k", "p": "p", "\\binom{n}{k}": "math.comb(n, k)"}
+}
