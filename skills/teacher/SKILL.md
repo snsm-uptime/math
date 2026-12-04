@@ -26,4 +26,4 @@ Las celdas salen del contenido del tema: título y mapa de conocimientos, glosar
 - Las preguntas de validación se resuelven con `/qna-ipynb`. Delega esa resolución y no reimplementes su lógica.
 - `GLOSSARY.md` y `GLOSSARY-MAP.md` sólo los escribe `harness:domain-modeling`. Nunca los edites desde esta skill.
 - No escribas en `specs/` ni en `.specify/`.
-- Los notebooks se escriben en `3-probabilidad-estadistica/resumen/<tema>/`.
+- Los notebooks se escriben en `3-probabilidad-estadistica/resumen/<tema>/`. Si el tema tiene más de 5 notas de contenido (sin contar las de preguntas), se crea la subcarpeta `<tema>/<slug>/` y el notebook va ahí.

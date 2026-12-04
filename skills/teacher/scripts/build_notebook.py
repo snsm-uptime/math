@@ -60,6 +60,15 @@ def contexto(tema_dir, tema, glosario):
             "glosario": glosario, "ejemplos_dir": EJEMPLOS, "python": python}
 
 
+LIMITE_NOTAS = 5  # más de este número de notas de contenido -> subcarpeta propia
+
+
+def salida_por_defecto(tema_dir, slug):
+    """Carpeta de salida: el tema, o una subcarpeta con el slug si el tema es grande."""
+    notas = [f for f in tema_dir.glob("*.md") if "preguntas" not in f.stem.lower()]
+    return tema_dir / slug if len(notas) > LIMITE_NOTAS else tema_dir
+
+
 def slug_por_defecto(tema):
     partes = tema.split("-", 1)
     return partes[1] if len(partes) == 2 and partes[0].isdigit() else tema
@@ -80,8 +89,8 @@ def main(argv=None):
             print(f"  {t}", file=sys.stderr)
         return 2
 
-    salida_dir = a.salida_dir or tema_dir
     slug = a.slug or slug_por_defecto(a.tema)
+    salida_dir = a.salida_dir or salida_por_defecto(tema_dir, slug)
     destino = salida_dir / f"{slug}.ipynb"
     if destino.exists() and not a.overwrite:
         print(f"Ya existe {destino}. Pregunta al lector antes de usar --overwrite.", file=sys.stderr)
