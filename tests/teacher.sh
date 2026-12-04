@@ -7,12 +7,12 @@ PY="$RAIZ/.venv/bin/python"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
-"$PY" "$RAIZ/skills/resumen-ipynb/scripts/build_notebook.py" 02-reglas-y-bayes --slug smoke --salida-dir "$TMP" >/dev/null
-"$RAIZ/skills/resumen-ipynb/scripts/execute_check.sh" "$TMP/smoke.ipynb"
+"$PY" "$RAIZ/skills/teacher/scripts/build_notebook.py" 02-reglas-y-bayes --slug smoke --salida-dir "$TMP" >/dev/null
+"$RAIZ/skills/teacher/scripts/execute_check.sh" "$TMP/smoke.ipynb"
 
 "$PY" - "$RAIZ/GLOSSARY.md" "$TMP/smoke.ipynb" <<'PYEOF'
 import json, re, sys
-sys.path.insert(0, sys.argv[1].rsplit("/", 1)[0] + "/skills/resumen-ipynb/scripts")
+sys.path.insert(0, sys.argv[1].rsplit("/", 1)[0] + "/skills/teacher/scripts")
 from glosario import leer_glosario, terminos_evitar
 evitar = terminos_evitar(leer_glosario(sys.argv[1]))
 nb = json.load(open(sys.argv[2], encoding="utf-8"))

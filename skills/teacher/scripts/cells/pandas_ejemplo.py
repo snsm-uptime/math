@@ -6,7 +6,7 @@ def construir(ctx):
     ruta = ctx["ejemplos_dir"] / f"{ctx['tema']}.json"
     if not ruta.exists():
         return [("markdown", "## Ejemplo en Python\n\nPendiente: este tema aún no tiene un ejemplo "
-                 f"en `skills/resumen-ipynb/ejemplos/{ctx['tema']}.json`.")]
+                 f"en `skills/teacher/ejemplos/{ctx['tema']}.json`.")]
     ej = json.loads(ruta.read_text(encoding="utf-8"))
     datos = json.dumps(ej["datos"], ensure_ascii=False, indent=4)
     calculos = json.dumps(ej["calculos"], ensure_ascii=False, indent=4)
